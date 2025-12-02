@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS-blue.svg)](#)
 [![Status](https://img.shields.io/badge/Status-Active-success.svg)](#)
 
-![[Screenshot From 2025-12-02 12-45-35.png]]
+<img width="1100" height="576" alt="Screenshot From 2025-12-02 12-45-35" src="https://github.com/user-attachments/assets/cdf398bb-cf37-438d-8cee-e7aa5bc47cf2" />
 
 ---
 
@@ -80,8 +80,8 @@ With 14+ built-in reconnaissance modules and automated dependency installation, 
 
 ```bash
 # Clone the repository
-git clone https://github.com/gopi-infosec/ad-recon.git
-cd ad-recon
+git clone https://github.com/gopi-infosec/ad-recon-v2.git
+cd ad-recon-v2
 
 # Make installer executable & run
 chmod +x install.sh
@@ -237,11 +237,11 @@ AD-RECON integrates with industry-standard reconnaissance tools:
 
 ### Geo IP Lookup
 
-![[Screenshot From 2025-12-02 12-53-49.png]]
+<img width="1018" height="533" alt="Screenshot From 2025-12-02 12-53-49" src="https://github.com/user-attachments/assets/d56dcdc5-00f3-4367-a28a-9dc73a1e67e9" />
 
 ### WAF Detection
 
-![[Screenshot From 2025-12-02 13-01-03.png]]
+<img width="1199" height="549" alt="Screenshot From 2025-12-02 13-01-03" src="https://github.com/user-attachments/assets/be4e7904-2c16-4d30-98c8-2aa9fdc73e76" />
 
 ---
 
@@ -258,7 +258,7 @@ AD-RECON integrates with industry-standard reconnaissance tools:
 ## 📂 Directory Structure
 
 ```
-ad-recon/
+ad-recon-v2/
 ├── ad-recon.sh          # Main reconnaissance tool
 ├── install.sh           # Automated installer
 ├── README.md            # Documentation
